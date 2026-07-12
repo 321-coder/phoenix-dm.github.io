@@ -1,21 +1,7 @@
-  </head>
-  <body>
-
-  <h1>Добро пожаловать на официальный сайт Phoenix DM!</h1>
-
-  <div class="logo">
-      <!-- SVG логотип (оранжевая звезда с дугой) -->
-      <svg width="100" height="100" viewBox="0 0 100 100" fill="none">
-        <path d="M50 10 L65 40 L95 45 L70 65 L75 95 L50 80 L25 95 L30 65 L5 45 L35 40 Z" fill="#FFA500" />
-        <path d="M50 20 C70 20 70 50 50 50 C30 50 30 20 50 20 Z" fill="#FFD700" opacity="0.6" />
-      </svg>
-    </div>
-
-   <div class="links">
-      <a href="https://discord.com" target="_blank" rel="noopener noreferrer">Discord</a>
-      <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer">ТикТок</a>
-      <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
-    </div>
-
-  </body>
-</html>
+<h1>Добро пожаловать на оффициальный сайт Phoenix DM!</h1>
+<img src="https://media.discordapp.net/attachments/1525569745385160704/1525847442531291247/logo.png?ex=6a54dfab&is=6a538e2b&hm=1746bdc6af38bc5f3cf1bd9de2ccee0a7850a47038b22956f3d05eaabfe2a458&=&format=webp&quality=lossless&width=1522&height=856" alt="Phoenix DM" style="max-width: 100%; border-radius: 8px;">
+<div style="text-align: center;">
+  <a href="https://discord.gg/rHWPrQZWCs" target="_blank" rel="noopener noreferrer" style="color: #031aab; text-decoration: underline; margin-right: 90px;">Discord</a>
+  <a href="https://www.tiktok.com/@official_phoenixrp" target="_blank" rel="noopener noreferrer" style="color: #010208; text-decoration: underline; margin-right: 90px;">ТикТок</a>
+  <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" style="color: #e00926; text-decoration: underline;">YouTube</a>
+</div>
